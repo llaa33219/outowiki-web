@@ -1,0 +1,6 @@
+{
+  "provider": "openai",
+  "api_key": "sk-cp-Kc6V5Aw4-2JkCMKQNMwBj5mmz7RHCnhckRSwFbTgYkJ6bTzoU37ivi_0beQUX36rQ8BCy0pd2yQs2zB5OxiEVVm0dvBKCC48WgyjF1rs9jTUX11u-1sBGsk",
+  "model": "MiniMax-M2.7",
+  "base_url": "https://api.minimax.io/v1"
+}
